@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo Chamber - Understand the Other Side</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p class="mb-0 text-center">The hardest challenge isn't being heard. It's listening.</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <svg class="logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#FAFAFA" stroke-width="3"/>
+                    <!-- Sound waves breaking out -->
+                    <path d="M 180 100 Q 160 100 160 80" fill="none" stroke="#5C6BC0" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M 180 100 Q 160 100 160 120" fill="none" stroke="#5C6BC0" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M 190 100 Q 170 100 170 70" fill="none" stroke="#EF5350" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M 190 100 Q 170 100 170 130" fill="none" stroke="#EF5350" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M 200 100 Q 180 100 180 60" fill="none" stroke="#FAFAFA" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M 200 100 Q 180 100 180 140" fill="none" stroke="#FAFAFA" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <h1 class="brand-name">Echo Chamber</h1>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">Understand the Other Side</h2>
+            <p class="hero-subtitle">AI-powered platform that exposes you to the strongest, most articulate arguments against your own beliefs</p>
+            
+            <!-- Non-political Example -->
+            <div class="example-box">
+                <h3>Example: Remote Work</h3>
+                <div class="example-content">
+                    <div class="viewpoint viewpoint-pro">
+                        <h4>Your View: Remote work increases productivity</h4>
+                        <p>Remote work eliminates commute time, reduces office distractions, and allows employees to work in their optimal environment.</p>
+                    </div>
+                    <div class="viewpoint viewpoint-con">
+                        <h4>AI-Curated Counterargument:</h4>
+                        <p>While remote work offers flexibility, it can reduce spontaneous collaboration and innovation. Face-to-face interactions often spark creative solutions that video calls cannot replicate. Additionally, the lack of physical presence can weaken team cohesion and make it harder to build trust and company culture, which are crucial for long-term organizational success.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3>AI-Curated Counterarguments</h3>
+                        <p>Our AI finds and presents the most compelling, well-reasoned arguments that challenge your perspective, not strawmen.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon red">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <h3>Civil Discourse Training</h3>
+                        <p>Learn to engage with opposing views constructively, building empathy and critical thinking skills.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                        <h3>Anonymous & Secure</h3>
+                        <p>Your privacy is paramount. Engage freely without fear of judgment or data exploitation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perspective Challenge Demo -->
+    <section class="demo">
+        <div class="container">
+            <h2 class="section-title">Perspective Challenge</h2>
+            <p class="section-subtitle">Try our AI on a neutral topic</p>
+            
+            <div class="demo-container">
+                <div class="demo-topic-selector">
+                    <label for="topic-select">Choose a topic:</label>
+                    <select id="topic-select" class="form-select">
+                        <option value="">Select a topic...</option>
+                        <option value="coffee">Coffee vs. Tea</option>
+                        <option value="books">Physical Books vs. E-books</option>
+                        <option value="exercise">Morning vs. Evening Exercise</option>
+                        <option value="music">Live Music vs. Recorded Music</option>
+                    </select>
+                </div>
+                
+                <div id="demo-content" class="demo-content" style="display: none;">
+                    <div class="demo-viewpoint">
+                        <h4 id="demo-your-view"></h4>
+                        <p id="demo-your-argument"></p>
+                    </div>
+                    <div class="demo-divider">
+                        <span>AI Counterargument</span>
+                    </div>
+                    <div class="demo-viewpoint demo-counter">
+                        <h4>Strongest Opposing View:</h4>
+                        <p id="demo-counter-argument"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sign-up Section -->
+    <section class="signup">
+        <div class="container">
+            <h2 class="section-title">Ready to Challenge Your Perspective?</h2>
+            <p class="section-subtitle">Join Echo Chamber and break free from your echo chamber</p>
+            
+            <form id="signup-form" class="signup-form">
+                <div class="row g-3 justify-content-center">
+                    <div class="col-md-4">
+                        <input type="email" class="form-control" id="email" placeholder="Your email" required>
+                    </div>
+                    <div class="col-md-4">
+                        <button type="submit" class="btn btn-primary w-100">Get Started</button>
+                    </div>
+                </div>
+                <div class="privacy-note">
+                    <p><small>🔒 We never share your email. No tracking. No ads. Just perspective.</small></p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Bottom Bar -->
+    <footer class="footer">
+        <div class="container">
+            <p class="mb-0 text-center">© 2025 Echo Chamber. Developed by <a href="https://rivertheme.com/" class="footer-link" target="_blank" rel="noopener noreferrer">RiverTheme</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
